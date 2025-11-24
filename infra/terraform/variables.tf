@@ -1,1 +1,12 @@
 variable "location" { default = "westeurope" }
+variable "resource_group_name" { default = "rg-iot-analytics" }
+variable "iot_hub_name" { default = "iot-hub-platform" }
+variable "eventhub_namespace" { default = "eh-namespace-platform" }
+variable "cosmosdb_account" { default = "cosmos-iot-platform" }
+variable "storage_account" { default = "storagedatalakeplatform" }
+variable "containerapps_env_name" { default = "ca-env-iot" }
+variable "api_service_name" { default = "api-iot-service" }
+variable "function_app_name" { default = "func-iot-processor" }
+variable "acr_name" { default = "acr-iot-analytics" }
+variable "admin_username" { default = "azureadmin" }
+variable "admin_password" { type = string }
