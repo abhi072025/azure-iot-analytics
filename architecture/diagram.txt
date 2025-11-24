@@ -1,0 +1,1 @@
+IoT Devices -> IoT Hub -> Event Hub -> Azure Functions -> Cosmos DB / Data Lake -> API Service -> Power BI

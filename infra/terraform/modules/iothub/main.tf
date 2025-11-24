@@ -1,0 +1,1 @@
+resource "azurerm_iothub" "iot" { name = var.iot_hub_name resource_group_name = var.resource_group_name location = var.location sku { name="S1" capacity=1 } } output "iot_hub_hostname" { value = azurerm_iothub.iot.hostname }

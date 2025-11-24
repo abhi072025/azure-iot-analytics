@@ -1,0 +1,1 @@
+output "iot_hub_hostname" { value = "demo-iothub" }
